@@ -4,7 +4,8 @@ import json
 # Define your games with their acronyms and Universe IDs
 GAMES = {
     "MTL": 10769008061,
-    "MWT": 6529917434
+    "MWT": 6529917434,
+    "FSZ": 947021095
 }
 
 output_data = {}
@@ -22,6 +23,6 @@ for key, universe_id in GAMES.items():
         print(f"Failed to fetch {key}: {e}")
         output_data[key] = 0
 
-# Save both counts to likes.json
+# Save all counts to likes.json
 with open("likes.json", "w") as f:
     json.dump(output_data, f)
